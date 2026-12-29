@@ -27,7 +27,7 @@ Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & 
 
 ## 4-Model 480p Benchmark Scoreboard (Dec 2026)
 
-Every row below was generated on **December 24, 2026** via [SeedDance3.org](https://seeddance3.org/) from one identical product photo (`SOLAR BREW / COLD BREW`, 17 printed letters), one identical prompt, and **zero rerolls**. Raw CSV: [`benchmarks/2026-12-solar-brew-51-letter-benchmark.csv`](./benchmarks/2026-12-solar-brew-51-letter-benchmark.csv).
+Every row below was generated on **December 24, 2026** via [SeedDance3.org](https://seeddance3.org/) from one identical product photo (`SOLAR BREW / COLD BREW`, 17 printed letters), one identical prompt, and **zero rerolls**. Raw CSV: [`benchmarks/2026-12-solar-brew-51-letter-benchmark.csv`](./benchmarks/2026-12-solar-brew-51-letter-benchmark.csv) · Combined JSON dataset: [`benchmarks/benchmarks-2026.json`](./benchmarks/benchmarks-2026.json).
 
 | Model (480p Setting) | VIP Credits/s | Non-VIP Clip Cost | Real Exported Pixels | Gen Time | 51-Letter Score | Warped / Hidden | Audio Measured | Full Write-Up |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
