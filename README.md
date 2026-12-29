@@ -146,7 +146,7 @@ with open("benchmarks/2026-12-solar-brew-51-letter-benchmark.csv", newline="") a
   - [Seedance 2.0 Mini 480p vs 720p: Is 480p Good Enough?](https://www.youtube.com/watch?v=lGaNzdaSI6M)
   - [4 Budget 480p AI Video Models Tested Side-by-Side](https://www.youtube.com/watch?v=GPmvJtCvRww)
   - [How to Turn a Storyboard into a Full AI Video (Seedance 2.6)](https://www.youtube.com/watch?v=tZbtHzpXisw)
-- **Companion Prompt Repository:** [sanpaoxiao2-glitch/awesome-seedance25-prompts](https://github.com/sanpaoxiao2-glitch/awesome-seedance25-prompts) — 70+ curated Seedance multimodal prompt templates & cheat sheets.
+- **Interactive Prompt Library:** [SeedDance3 Prompt Library](https://seeddance3.org/prompts) — curated Seedance 2.6, Kling 4.5, and PixVerse V7 multimodal prompt templates & shot lists.
 
 ---
 

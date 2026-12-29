@@ -2,7 +2,7 @@ checked_date,model,developer,min_duration_sec,max_duration_sec,resolutions,vip_4
 2026-12-29,Seedance 2.6,ByteDance (Seed),4,30,720p|1080p|4K,,20,46,75 (4K),Yes (multilingual speech/SFX/BGM),True 4K native output + up to 50 multimodal references,https://seeddance3.org/seedance-2-6
 2026-12-29,Seedance 2.0 Mini,ByteDance (Seed),4,15,480p|720p,3,6,,,Yes,Ultra-low-cost 480p drafting (864x496; eligible for 15 welcome credits),https://seeddance3.org/seedance-2-6
 2026-12-29,Seedance 2.5,ByteDance (Seed),4,30,480p|720p|1080p|4K,9,20,46,75 (4K),Yes,30s multi-reference scenes with 480p draft support,https://seeddance3.org/seedance-2-6
-2026-12-29,Kling 4.5 Preview,Kuaishou,3,45,480p Draft|1080p HD,12,,45,,Yes (26+ languages & foley),Action physics + anime motion + zero-warp product text (50/51),https://seeddance3.org/kling-4-5
+2026-12-29,Kling 4.5 Preview,Kuaishou,3,45,480p Draft|1080p HD,12,,45,,Yes (26+ languages & foley),Action physics + anime motion + 0 warped letters in 1-clip 480p pilot (50/51),https://seeddance3.org/kling-4-5
 2026-12-29,PixVerse V7,PixVerse,3,60,480p|720p|1080p|2K,9,18,36,67 (2K),Yes,60s single-pass takes + 0.1s timestamp cues + fast 56s 480p renders,https://seeddance3.org/pixverse-v7
 2026-12-29,Meta Muse Video 2,Meta,4,30,720p,,20,,,Yes,Stylized creative audio-visual clips,https://seeddance3.org/muse-video-2
 2026-12-29,HappyWan 1.0,Alibaba Wan Family,2,45,480p|720p|1080p,9,20,40,,Yes,Open-family Wan long-clip generation,https://seeddance3.org/happywan
