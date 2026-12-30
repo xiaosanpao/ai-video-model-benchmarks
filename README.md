@@ -1,11 +1,13 @@
 # AI Video Model Benchmarks (2026) — 51-Letter Product Label Test & Real 480p Pixel Audit
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
-[![Benchmark Date: Dec 2026](https://img.shields.io/badge/Tested-Dec%202026-10b981.svg)](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026)
-[![Protocol: Zero Rerolls](https://img.shields.io/badge/Protocol-Zero%20Rerolls-0ea5e9.svg)](#methodology-51-letter-label-fidelity-benchmark)
+[![Pilot Date: Dec 2026](https://img.shields.io/badge/Pilot-Dec%202026%20(n%3D1)-10b981.svg)](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026)
+[![Protocol: Zero Rerolls](https://img.shields.io/badge/Protocol-Zero%20Rerolls-0ea5e9.svg)](#methodology-51-letter-label-fidelity-pilot)
 [![Free Cost Calculator](https://img.shields.io/badge/Tool-AI%20Video%20Cost%20Calculator-f59e0b.svg)](https://seeddance3.org/tools/ai-video-cost-calculator)
 
-**Direct Summary (Checked Dec 29, 2026):** In our single-shot, zero-reroll **SeedDance3 51-Letter Label Fidelity Benchmark** across four budget 480p AI video models, **all four passed the ≥ 46/51 readability bar** — yet `"480p"` exported at four different pixel sizes (`752×416` to `864×496`) and varied 5.5× in speed (`31s`–`2m 49s`) and 4× in cost (`3`–`12 VIP cr/s`). **Kling 4.5 Preview** (`50/51`, 0 warped) and **PixVerse V7** (`50/51`, 56s, 9 VIP cr/s) tied for top label accuracy, **Seedance 2.0 Mini** won cost and pixel count (`3 cr/s`, `864×496`, `48/51`), and **Grok Imagine 1.5** won speed (`31s`, `48/51`, 0 warped, near-silent `-62.6 dB`).
+> **Pilot Scope (`n = 1`) & Commercial Disclosure:** Every 51-letter score in this repository comes from a **single-clip pilot (`n = 1` clip per model, zero rerolls)** run on December 24, 2026. Multi-run replication (`n ≥ 3`) is pending, so these observations illustrate single-run behavior rather than statistically significant rankings. **Commercial disclosure:** [SeedDance3.org](https://seeddance3.org/) is a commercial multi-model workspace that sells paid credit access to all models tested here; clips were generated on SeedDance3.org at published VIP credit rates.
+
+**Direct Summary (Checked Dec 30, 2026):** In our single-clip, zero-reroll **SeedDance3 51-Letter Label Fidelity Pilot (`n = 1` per model)** across four budget 480p AI video models, every single clip cleared the pre-set `≥ 46/51` readability check — yet `"480p"` exported at four different pixel sizes (`752×416` to `864×496`) and varied 5.5× in render time (`31s`–`2m 49s`) and 4× in credit rate (`3`–`12 VIP cr/s`). In these `n = 1` clips, **Kling 4.5 Preview** (`50/51`, 0 warped letters in this clip) and **PixVerse V7** (`50/51`, `56s`, `9 VIP cr/s`, 1 warped `W`) tied for the highest label count, **Seedance 2.0 Mini** had the lowest credit rate and largest exported frame (`3 cr/s`, `864×496`, `48/51`), and **Grok Imagine 1.5** had the shortest render time (`31s`, `48/51`, 0 warped letters in this clip, near-silent `-62.6 dB`).
 
 Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & **[AI Trend Kitchen (YouTube)](https://www.youtube.com/channel/UCtVQXZNhDrh39tkPs-lPn_w)** — open raw data, pixel crops, and reproducible e-commerce prompts under CC BY 4.0.
 
@@ -13,11 +15,11 @@ Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & 
 
 ## Table of Contents
 
-- [4-Model 480p Benchmark Scoreboard (Dec 2026)](#4-model-480p-benchmark-scoreboard-dec-2026)
-- [Seedance 2.0 Mini: 480p vs 720p Test](#seedance-20-mini-480p-vs-720p-test)
+- [4-Model 480p Pilot Scoreboard (Dec 2026 · n = 1)](#4-model-480p-pilot-scoreboard-dec-2026--n--1)
+- [Seedance 2.0 Mini: 480p vs 720p Pilot (n = 1)](#seedance-20-mini-480p-vs-720p-pilot-n--1)
 - [Dec 2026 Flagship Comparison: Seedance 2.6 vs Kling 4.5 vs PixVerse V7](#dec-2026-flagship-comparison-seedance-26-vs-kling-45-vs-pixverse-v7)
 - [Raw Pixel Evidence & Scorecards](#raw-pixel-evidence--scorecards)
-- [Methodology: 51-Letter Label Fidelity Benchmark](#methodology-51-letter-label-fidelity-benchmark)
+- [Methodology: 51-Letter Label Fidelity Pilot](#methodology-51-letter-label-fidelity-pilot)
 - [Quick Start: Use the Open CSV Data & Prompts](#quick-start-use-the-open-csv-data--prompts)
 - [Interactive Free Tools & Full Guides](#interactive-free-tools--full-guides)
 - [Frequently Asked Questions](#frequently-asked-questions)
@@ -25,30 +27,30 @@ Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & 
 
 ---
 
-## 4-Model 480p Benchmark Scoreboard (Dec 2026)
+## 4-Model 480p Pilot Scoreboard (Dec 2026 · n = 1)
 
-Every row below was generated on **December 24, 2026** via [SeedDance3.org](https://seeddance3.org/) from one identical product photo (`SOLAR BREW / COLD BREW`, 17 printed letters), one identical prompt, and **zero rerolls**. Raw CSV: [`benchmarks/2026-12-solar-brew-51-letter-benchmark.csv`](./benchmarks/2026-12-solar-brew-51-letter-benchmark.csv) · Combined JSON dataset: [`benchmarks/benchmarks-2026.json`](./benchmarks/benchmarks-2026.json).
+Every row below is a **single-clip (`n = 1`) run** generated on **December 24, 2026** via [SeedDance3.org](https://seeddance3.org/) from one identical product photo (`SOLAR BREW / COLD BREW`, 17 printed letters), one identical prompt, and **zero rerolls** (multi-run replication pending). Raw CSV: [`benchmarks/2026-12-solar-brew-51-letter-benchmark.csv`](./benchmarks/2026-12-solar-brew-51-letter-benchmark.csv) · Combined JSON dataset: [`benchmarks/benchmarks-2026.json`](./benchmarks/benchmarks-2026.json).
 
-| Model (480p Setting) | VIP Credits/s | Non-VIP Clip Cost | Real Exported Pixels | Gen Time | 51-Letter Score | Warped / Hidden | Audio Measured | Full Write-Up |
+| Model (480p Setting) | VIP Credits/s | Non-VIP Clip Cost | Real Exported Pixels | Gen Time | Pilot Score (`n=1`) | Warped / Hidden (in clip) | Audio Measured | Full Write-Up |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Seedance 2.0 Mini** | **3 cr/s** | `12 cr` (4s · no markup ≤5s) | **`864 × 496`** (`428.5k px`) | `1m 25s` | **48 / 51** (PASS) | 1 warped (`B→6`), 2 hidden edge `S` | Native audio ON | [Mini 480p vs 720p](https://seeddance3.org/blog/seedance-2-0-mini-480p-vs-720p-test) |
-| **Grok Imagine 1.5** | **5 cr/s** | `15 cr` (3s) | `752 × 416` (`312.8k px`) | **`31s`** | **48 / 51** (PASS) | **0 warped**, 3 hidden by thumb | Near-silent (`-62.6 dB`) | [4-Model 480p Audit](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026) |
-| **PixVerse V7** | **9 cr/s** | `34 cr` (3s) | `854 × 480` (`409.9k px`) | `56s` | **50 / 51** (PASS) | 1 warped 3-pt `W` (`2.08s`), **0 hidden** | Native ambient audio | [PixVerse vs Kling](https://seeddance3.org/blog/pixverse-v7-vs-kling-4-5-label-text-test) |
-| **Kling 4.5 Preview** | **12 cr/s** | `45 cr` (3s) | `848 × 480` (`407.0k px`) | `2m 49s` | **50 / 51** (PASS) | **0 warped**, 1 briefly hidden `S` | Native ambient audio | [PixVerse vs Kling](https://seeddance3.org/blog/pixverse-v7-vs-kling-4-5-label-text-test) |
+| **Seedance 2.0 Mini** | **3 cr/s** | `12 cr` (4s · no markup ≤5s) | **`864 × 496`** (`428.5k px`) | `1m 25s` | **48 / 51** (`n=1`) | 1 warped (`B→6`), 2 hidden edge `S` | Native audio ON | [Mini 480p vs 720p](https://seeddance3.org/blog/seedance-2-0-mini-480p-vs-720p-test) |
+| **Grok Imagine 1.5** | **5 cr/s** | `15 cr` (3s) | `752 × 416` (`312.8k px`) | **`31s`** | **48 / 51** (`n=1`) | **0 warped in clip**, 3 hidden by thumb | Near-silent (`-62.6 dB`) | [4-Model 480p Audit](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026) |
+| **PixVerse V7** | **9 cr/s** | `34 cr` (3s) | `854 × 480` (`409.9k px`) | `56s` | **50 / 51** (`n=1`, tied) | 1 warped 3-pt `W` (`2.08s`), **0 hidden** | Native ambient audio | [PixVerse vs Kling](https://seeddance3.org/blog/pixverse-v7-vs-kling-4-5-label-text-test) |
+| **Kling 4.5 Preview** | **12 cr/s** | `45 cr` (3s) | `848 × 480` (`407.0k px`) | `2m 49s` | **50 / 51** (`n=1`, tied) | **0 warped in clip**, 1 briefly hidden `S` | Native ambient audio | [PixVerse vs Kling](https://seeddance3.org/blog/pixverse-v7-vs-kling-4-5-label-text-test) |
 
-**Key takeaway:** Selecting `"480p"` on Seedance 2.0 Mini outputs **37% more pixels** (`864×496`) than Grok Imagine 1.5 (`752×416`) at 40% lower credit cost — while Kling 4.5 Preview and PixVerse V7 both hit `50/51` with opposite trade-offs (Kling = zero glyph warping; PixVerse = 3× faster & 25% cheaper).
+**Key pilot observation (`n = 1`):** Selecting `"480p"` on Seedance 2.0 Mini exported **37% more pixels** (`864×496`) than Grok Imagine 1.5 (`752×416`) at 40% lower credit cost — while Kling 4.5 Preview and PixVerse V7 tied at `50/51` in this single-clip run with different trade-offs (Kling logged 0 warped letters in its clip; PixVerse rendered ~3× faster at 25% lower credit cost).
 
 ---
 
-## Seedance 2.0 Mini: 480p vs 720p Test
+## Seedance 2.0 Mini: 480p vs 720p Pilot (n = 1)
 
 Is 480p usable for product prompt drafts (and covered by the 15 one-time welcome credits on [SeedDance3.org](https://seeddance3.org/seedance-2-6)), or should you immediately pay 2× for 720p?
 
-| Metric | Seedance 2.0 Mini · 480p (4s) | Seedance 2.0 Mini · 720p (4s) |
+| Metric | Seedance 2.0 Mini · 480p (4s, `n=1`) | Seedance 2.0 Mini · 720p (4s, `n=1`) |
 | --- | --- | --- |
 | **Actual Exported Resolution** | `864 × 496` | `1280 × 720` (true HD) |
-| **51-Letter Score (0.5s / 1.5s / 2.5s)** | **48 / 51 (PASS)** | **42 / 51 (Inconclusive · 42 + 9 = 51)** |
-| **Warped Letters** | `1` (`B→6` in 10px `COLD BREW` at `2.5s`) | **`0` warped letters** |
+| **51-Letter Pilot Score (0.5s / 1.5s / 2.5s)** | **48 / 51** (`n=1`) | **42 / 51** (Inconclusive · 42 + 9 = 51) |
+| **Warped Letters (in clip)** | `1` (`B→6` in 10px `COLD BREW` at `2.5s`) | **`0` warped letters in this clip** |
 | **Hidden / Occluded Letters** | `2` (edge `S`) | `9` (generated thumb crossed `BREW`) |
 | **VIP Credit Rate** | **3 cr/s** (`12 cr` for 4s · `15 cr` for 5s) | **6 cr/s** (`24 cr` for 4s) |
 | **Non-VIP Credit Rate** | `3 cr/s` up to 5s | `30 cr` for 4s |
@@ -71,7 +73,7 @@ Full 8-model spec and credit CSV: [`benchmarks/2026-12-flagship-specs-and-pricin
 | **720p VIP Rate** | `20 cr/s` | — | **`18 cr/s`** |
 | **1080p VIP Rate** | `46 cr/s` | `45 cr/s` | **`36 cr/s`** |
 | **2K / 4K VIP Rate** | `75 cr/s` (4K) | — | **`67 cr/s`** (2K) |
-| **Signature Strength** | Up to **50 multimodal refs** + native 4K | Action physics, anime & **0-warp text** | **60s continuous takes** + `[0.1s]` cues |
+| **Signature Strength** | Up to **50 multimodal refs** + native 4K | Action physics, anime & `50/51` tied (`0W` in `n=1` pilot) | **60s continuous takes** + `[0.1s]` cues (`50/51` tied in `n=1` pilot) |
 
 Full flagship guide with curated community video demos: [Seedance 2.6 vs Kling 4.5 vs PixVerse V7 (2026)](https://seeddance3.org/blog/seedance-2-6-vs-kling-4-5-vs-pixverse-v7).
 Tracking **Seedance 3.0** (previewed at ByteDance's Dec 16, 2026 FORCE conference for early 2027)? See [`docs/seedance-3-release-tracker.md`](./docs/seedance-3-release-tracker.md) and the live [Seedance 3.0 Release Date & Status Tracker](https://seeddance3.org/blog/seedance-3-release-date-status-tracker).
@@ -92,14 +94,14 @@ All crops below use **nearest-neighbor raw pixel zoom** (zero AI upscaling or po
 
 ---
 
-## Methodology: 51-Letter Label Fidelity Benchmark
+## Methodology: 51-Letter Label Fidelity Pilot
 
-Most AI video comparisons recycle marketing sheets or cherry-pick the best of 10 rerolls. Our open protocol enforces four reproducible controls:
+Most AI video comparisons recycle marketing sheets or cherry-pick the best of 10 rerolls. Our open pilot protocol (`n = 1` clip per model to date; multi-run replication planned) enforces four reproducible controls:
 
 1. **Fictional brand packaging (`SOLAR BREW / COLD BREW`, 17 printed uppercase letters)** — prevents models from recalling famous real logos from pre-training data.
 2. **One identical prompt** — zero model-specific prompt tuning across candidates.
-3. **Zero rerolls** — the first finished clip is scored as-is, defects included.
-4. **3 fixed timestamps (`0.5s`, `1.5s`, `2.5s` × 17 letters = 51 checks; PASS ≥ 46/51)** — strictly separates **warped** (AI glyph mutation) from **hidden** (normal physical occlusion by hand or can rotation).
+3. **Zero rerolls (`n = 1` initial pilot)** — the first finished clip is scored as-is, defects included.
+4. **3 fixed timestamps (`0.5s`, `1.5s`, `2.5s` × 17 letters = 51 checks; pre-set readability check bar ≥ 46/51)** — strictly separates **warped** (AI glyph mutation) from **hidden** (normal physical occlusion by hand or can rotation).
 
 Read the exact test prompt, anti-warp prompt formula, and model-specific syntax notes in [`prompts/solar-brew-51-letter-protocol.md`](./prompts/solar-brew-51-letter-protocol.md).
 
@@ -155,11 +157,11 @@ with open("benchmarks/2026-12-solar-brew-51-letter-benchmark.csv", newline="") a
 ### Why did "480p" export four different pixel resolutions across models?
 Each model family snaps 16:9 frames to different internal spatial grids or macroblock multiples. On our 16:9 test image, Seedance 2.0 Mini exported `864×496` (428.5k px), PixVerse V7 exported standard `854×480` (409.9k px), Kling 4.5 Preview exported `848×480` (407.0k px), and Grok Imagine 1.5 exported `752×416` (312.8k px).
 
-### Which 480p AI video model keeps product packaging text cleanest without warping?
-**Kling 4.5 Preview** (`50/51`, 0 warped letters) and **Grok Imagine 1.5** (`48/51`, 0 warped letters) had zero glyph deformations across all 51 checks. **PixVerse V7** also tied at `50/51` and rendered 3× faster (`56s`) at 25% lower cost (`9 VIP cr/s`), with one warped `W` appearing from `2.08s` onward.
+### Which 480p AI video models logged the fewest warped letters in the pilot?
+In our single-clip pilot (`n = 1` per model, multi-run replication pending), **Kling 4.5 Preview** (`50/51`, 0 warped letters in this clip, 1 briefly hidden `S`) and **Grok Imagine 1.5** (`48/51`, 0 warped letters in this clip, 3 thumb-hidden) logged no glyph warps across the 51 checked timestamps. **PixVerse V7** tied Kling at `50/51` and rendered ~3× faster (`56s`) at 25% lower credit cost (`9 VIP cr/s`), with one warped `W` appearing from `2.08s` onward. Because `n = 1`, treat these as single-run pilot observations rather than guaranteed behavior on every prompt.
 
 ### Has ByteDance officially released Seedance 3.0 yet?
-As of **December 29, 2026**, ByteDance has launched **Seedance 2.6** (Dec 16, 2026 FORCE conference) and previewed **Seedance 3.0** for **early 2027**. Live updates and our launch-day 51-letter test schedule are tracked at [seeddance3.org/blog/seedance-3-release-date-status-tracker](https://seeddance3.org/blog/seedance-3-release-date-status-tracker).
+As of **December 30, 2026**, ByteDance has launched **Seedance 2.6** (Dec 16, 2026 FORCE conference) and previewed **Seedance 3.0** for **early 2027**. Live updates and our launch-day 51-letter test schedule are tracked at [seeddance3.org/blog/seedance-3-release-date-status-tracker](https://seeddance3.org/blog/seedance-3-release-date-status-tracker).
 
 ### How can I compare Seedance 2.6, Kling 4.5, and PixVerse V7 without buying separate subscriptions?
 You can run all of them from one browser workspace and shared credit balance (including non-expiring one-time credit packs and automatic refunds on failed renders) at **[SeedDance3.org](https://seeddance3.org/pricing)**.

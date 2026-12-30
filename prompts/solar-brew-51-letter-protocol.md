@@ -1,6 +1,6 @@
 # SeedDance3 51-Letter Product Label Benchmark Protocol & Anti-Warp Prompts
 
-This document contains the exact reproducible test rules, reference prompt, and e-commerce anti-warp prompt patterns behind our December 2026 480p & 720p AI video tests on [SeedDance3.org](https://seeddance3.org/).
+This document contains the exact reproducible test rules, reference prompt, and e-commerce anti-warp prompt patterns behind our December 2026 **single-clip pilot (`n = 1` per model, zero rerolls; multi-run replication pending)** on [SeedDance3.org](https://seeddance3.org/). **Commercial disclosure:** SeedDance3.org sells paid credit access to all models tested; clips were generated at published VIP rates.
 
 > Interactive version with one-click copy & model presets: **[Multi-Model AI Video Prompt & Shot-List Builder](https://seeddance3.org/tools/ai-video-prompt-builder)**
 
@@ -20,7 +20,7 @@ This document contains the exact reproducible test rules, reference prompt, and 
 4. **3 Fixed Checkpoints (`51` Total Letter Checks):**
    - Extract raw frames at `0.5s`, `1.5s`, and `2.5s` (`17 × 3 = 51`).
    - Inspect with **nearest-neighbor raw pixel zoom** (no AI upscaling).
-   - **Pass threshold:** `≥ 46 / 51` readable letters.
+   - **Pre-set readability check bar:** `≥ 46 / 51` readable letters (single-clip pilot rubric; multi-run replication pending).
    - **Strict Defect Classification:**
      - **Warped (`warped_letters`):** AI-hallucinated glyph distortion (e.g., `B → 6`, three-point `W`).
      - **Hidden (`hidden_letters`):** Physical occlusion by hand/thumb or can rim rotation — tracked separately so occlusion isn't mislabeled as typography hallucination.

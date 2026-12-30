@@ -1,12 +1,12 @@
-# Seedance 3.0 Release Date & Verified Status Tracker (Dec 29, 2026)
+# Seedance 3.0 Release Date & Verified Status Tracker (Dec 30, 2026)
 
 > Live web tracker with curated Seedance community showcases & FAQ: **[seeddance3.org/blog/seedance-3-release-date-status-tracker](https://seeddance3.org/blog/seedance-3-release-date-status-tracker)**
 
-## Current Status (Checked December 29, 2026)
+## Current Status (Checked December 30, 2026)
 
 At ByteDance's **December 16, 2026 FORCE conference**, ByteDance officially launched **Seedance 2.6** (up to true 4K, 30-second single-pass scenes, up to 50 multimodal references) and previewed **Seedance 3.0** for an expected rollout in **early 2027** (widely anticipated around the February 2027 Spring Festival window).
 
-| Version | Status (Dec 29, 2026) | Key Specs | Live Browser Access |
+| Version | Status (Dec 30, 2026) | Key Specs | Live Browser Access |
 | --- | --- | --- | --- |
 | **Seedance 2.0 / 2.0 Mini** | Live | 4–15s · 480p (`3 cr/s`, `864×496`) & 720p (`6 VIP cr/s`) | [SeedDance3.org/seedance-2-6](https://seeddance3.org/seedance-2-6) |
 | **Seedance 2.5** | Live (Aug 2026) | 4–30s · 50 multimodal refs · 480p–4K | [SeedDance3.org/seedance-2-6](https://seeddance3.org/seedance-2-6) |
