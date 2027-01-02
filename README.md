@@ -1,11 +1,12 @@
 # AI Video Model Benchmarks (2026) — 51-Letter Product Label Test & Real 480p Pixel Audit
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
-[![Pilot Date: Dec 2026](https://img.shields.io/badge/Pilot-Dec%202026%20(n%3D1)-10b981.svg)](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026)
-[![Protocol: Zero Rerolls](https://img.shields.io/badge/Protocol-Zero%20Rerolls-0ea5e9.svg)](#methodology-51-letter-label-fidelity-pilot)
+[![Veo 3.1 Lite: n=3](https://img.shields.io/badge/Veo%203.1%20Lite-2027--01--02%20(n%3D3)-10b981.svg)](https://seeddance3.org/blog/google-veo-3-1-lite-51-letter-benchmark-2027)
+[![Pilot Date: Dec 2026](https://img.shields.io/badge/480p%20Pilot-Dec%202026%20(n%3D1)-0ea5e9.svg)](https://seeddance3.org/blog/480p-ai-video-models-benchmark-2026)
+[![Protocol: Zero Rerolls](https://img.shields.io/badge/Protocol-Zero%20Rerolls-6366f1.svg)](#methodology-51-letter-label-fidelity-pilot)
 [![Free Cost Calculator](https://img.shields.io/badge/Tool-AI%20Video%20Cost%20Calculator-f59e0b.svg)](https://seeddance3.org/tools/ai-video-cost-calculator)
 
-> **Pilot Scope (`n = 1`) & Commercial Disclosure:** Every 51-letter score in this repository comes from a **single-clip pilot (`n = 1` clip per model, zero rerolls)** run on December 24, 2026. Multi-run replication (`n ≥ 3`) is pending, so these observations illustrate single-run behavior rather than statistically significant rankings. **Commercial disclosure:** [SeedDance3.org](https://seeddance3.org/) is a commercial multi-model workspace that sells paid credit access to all models tested here; clips were generated on SeedDance3.org at published VIP credit rates.
+> **Scope & Commercial Disclosure:** The Dec 24, 2026 480p/720p SeedDance3 rows below are a **single-clip pilot (`n = 1` clip per model, zero rerolls)**, while the **Jan 2, 2027 Google Veo 3.1 Lite** rows are a **3-run multi-seed replication (`n = 3`, zero rerolls)**. **Independence & commercial disclosure:** [SeedDance3.org](https://seeddance3.org/) is a commercial multi-model workspace that sells paid credits for Seedance, Kling, PixVerse, and Grok (those clips were generated on SeedDance3.org at published VIP credit rates). **Google Veo 3.1 Lite is not sold on SeedDance3.org** and was tested independently on **Google Flow (`flow.google.com`)** using paid Google Flow credits (`5` Flow cr/clip, `15` total, `$0` external paid API spend).
 
 **Direct Summary (Checked Dec 30, 2026):** In our single-clip, zero-reroll **SeedDance3 51-Letter Label Fidelity Pilot (`n = 1` per model)** across four budget 480p AI video models, every single clip cleared the pre-set `≥ 46/51` readability check — yet `"480p"` exported at four different pixel sizes (`752×416` to `864×496`) and varied 5.5× in render time (`31s`–`2m 49s`) and 4× in credit rate (`3`–`12 VIP cr/s`). In these `n = 1` clips, **Kling 4.5 Preview** (`50/51`, 0 warped letters in this clip) and **PixVerse V7** (`50/51`, `56s`, `9 VIP cr/s`, 1 warped `W`) tied for the highest label count, **Seedance 2.0 Mini** had the lowest credit rate and largest exported frame (`3 cr/s`, `864×496`, `48/51`), and **Grok Imagine 1.5** had the shortest render time (`31s`, `48/51`, 0 warped letters in this clip, near-silent `-62.6 dB`).
 
@@ -15,6 +16,7 @@ Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & 
 
 ## Table of Contents
 
+- [2027-01-02 Update: Google Veo 3.1 Lite 720p Multi-Run Replication (n = 3)](#2027-01-02-update-google-veo-31-lite-720p-multi-run-replication-n--3)
 - [4-Model 480p Pilot Scoreboard (Dec 2026 · n = 1)](#4-model-480p-pilot-scoreboard-dec-2026--n--1)
 - [Seedance 2.0 Mini: 480p vs 720p Pilot (n = 1)](#seedance-20-mini-480p-vs-720p-pilot-n--1)
 - [Dec 2026 Flagship Comparison: Seedance 2.6 vs Kling 4.5 vs PixVerse V7](#dec-2026-flagship-comparison-seedance-26-vs-kling-45-vs-pixverse-v7)
@@ -24,6 +26,29 @@ Published by the **[SeedDance3.org](https://seeddance3.org/) Benchmark Team** & 
 - [Interactive Free Tools & Full Guides](#interactive-free-tools--full-guides)
 - [Frequently Asked Questions](#frequently-asked-questions)
 - [Contributing & License](#contributing--license)
+
+---
+
+## 2027-01-02 Update: Google Veo 3.1 Lite 720p Multi-Run Replication (`n = 3`)
+
+**Direct Verdict (Tested Jan 2, 2027 on Google Flow · `n = 3` · Zero Rerolls):** Across 3 consecutive unedited 4-second i2v runs (`1280×720` native 720p, `24 fps`, H.264) using the exact same `SOLAR BREW / COLD BREW` product photo (`1344×756`) and verbatim prompt, **Google Veo 3.1 Lite** scored **`153 / 153`** readable checks (**`51/51` on all 3 runs**, `0` warped letters, `0` hidden letters), rendered in **`40–52s`** (`44.0s` mean, `40s` median), cost **`5` Google Flow credits per 4s clip** (`15` Flow credits total, `$0` external API spend), and generated quiet native 48 kHz stereo AAC audio (`-40.4` to `-47.9 dB` mean). Full bilingual analysis with all 3 playable raw MP4 clips: **[EN Full Report](https://seeddance3.org/blog/google-veo-3-1-lite-51-letter-benchmark-2027)** · **[中文评测报告](https://seeddance3.org/zh/blog/google-veo-3-1-lite-51-letter-benchmark-2027)**.
+
+| Run | Google Flow Edit ID | Exported Pixels (`fps`) | Length | Gen Time | Cost (Google Flow) | Audio (48 kHz Stereo AAC) | 51-Check Score | Warped / Hidden | Visual & Motion Audit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Run 1** | `04fd35d3-f652-4420-90fd-8b3cc79cd81a` | `1280 × 720` (`24 fps`) | `4.011s` | `52s` | `5 Flow cr` | `-40.4 dB` mean / `-22.7 dB` peak | **`51 / 51`** | `0W` / `0H` | Thumb crossed center-right of gold sun emblem by `2.5s`; ~5–10° late can turn (`2.5s–3.5s`). |
+| **Run 2** | `c0f8c05c-776d-4171-87a1-cb7c7b7412b1` | `1280 × 720` (`24 fps`) | `4.011s` | `40s` | `5 Flow cr` | `-47.9 dB` mean / `-25.5 dB` peak | **`51 / 51`** | `0W` / `0H` | Hand entered ~`1.5s`; thumb rested on upper-right of gold sun emblem by `2.5s`; mild rotation. |
+| **Run 3** | `d8116149-c504-402a-8f62-1b601559153b` | `1280 × 720` (`24 fps`) | `4.011s` | `40s` | `5 Flow cr` | `-44.8 dB` mean / `-28.5 dB` peak | **`51 / 51`** | `0W` / `0H` | Hand entered ~`1.5s`; thumb covered right-center of gold sun emblem by `2.5s`; minimal rotation. |
+| **Aggregate (`n = 3`)** | 3 consecutive clips, `0` rerolls | `1280 × 720` (`921.6k px`) | `4.011s` | **`44.0s` avg** (`40s` med) | **`15 Flow cr` total** (`1.25/s`) | **`-44.4 dB` mean** | **`153 / 153`** (`51.0` avg) | **`0W` / `0H`** | **`3/3` emblem thumb overlap**; conservative ~5–10° rotation. |
+
+**Honest Caveats (Read Before Comparing Across Models):**
+1. **Native 720p vs 480p pixel budget (>2× gap):** Veo 3.1 Lite exports native `1280×720` (`921,600 px`), more than double the pixel budget of the 480p pilot models (`312.8k–428.5k px`). Compare it first against `Seedance 2.0 Mini 720p` (`1280×720`, `n = 1`, `42/51` with `0` warped and `9` thumb-hidden letters), never as an apples-to-apples 480p result.
+2. **3/3 gold sun emblem overlap:** Veo 3.1 Lite kept every letter of `SOLAR BREW` and `COLD BREW` completely untouched, yet in all 3 runs (`3/3`) the adult thumb crossed over the center-right/upper-right of the gold sun emblem by `2.5s`.
+3. **Conservative ~5–10° rotation:** The can turned gently and late (`2.5s–3.5s`) compared with larger turns in other models, making front-facing typography easier to preserve.
+4. **Separate credit economy & independence disclosure:** SeedDance3.org sells paid credits for Seedance, Kling, PixVerse, and Grok; Google Veo 3.1 Lite was tested independently on Google Flow (`flow.google.com`) using paid Google Flow credits (`5 Flow cr` per 4s clip = `1.25 Flow cr/s`), which are not equivalent to SeedDance3 VIP credits.
+
+![Google Veo 3.1 Lite n=3 raw contact sheet across 0.5s, 1.5s, and 2.5s plus zoomed label crops showing 153/153 readable letters and 3/3 thumb-over-emblem overlap](./assets/veo31-lite-n3-contact-sheet.webp)
+
+![Cross-resolution scorecard separating 720p native Veo 3.1 Lite (n=3) and Seedance 2.0 Mini 720p (n=1) from 480p single-clip pilot models (n=1)](./assets/veo31-lite-vs-pilot-scorecard.webp)
 
 ---
 
